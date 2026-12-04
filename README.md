@@ -2,7 +2,7 @@
 
 **`Procurando emprego Jovem aprendiz TI`**
 
-Me chamo Kevin Ribeiro, tenho 16 anos e sou de São Paulo. Atualmente, curso o Ensino Médio Técnico, com foco na área de tecnologia. Sou apaixonado por Desenvolvimento Web e estou em constante aprendizado, buscando aprimorar minhas habilidades na criação de sites e aplicações modernas. Tenho interesse em tecnologias de front-end e back-end, sempre explorando HTML, CSS, JavaScript e outras ferramentas do ecossistema web. Meu objetivo é crescer na área de Web Development, desenvolvendo projetos cada vez mais completos e me preparando para uma carreira em Análise e Desenvolvimento de Sistemas.
+Me chamo Kevin Ribeiro, tenho 17 anos e sou de São Paulo. Atualmente, curso o Ensino Médio Técnico, com foco na área de tecnologia. Sou apaixonado por Desenvolvimento Web e estou em constante aprendizado, buscando aprimorar minhas habilidades na criação de sites e aplicações modernas. Tenho interesse em tecnologias de front-end e back-end, sempre explorando HTML, CSS, JavaScript e outras ferramentas do ecossistema web. Meu objetivo é crescer na área de Web Development, desenvolvendo projetos cada vez mais completos e me preparando para uma carreira em Análise e Desenvolvimento de Sistemas.
 
 <p align="left">
     <a href="https://github.com/NivkeKnight?tab=repositories&sort=stargazers">
